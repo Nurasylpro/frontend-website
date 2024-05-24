@@ -1,0 +1,61 @@
+.CTA{
+    margin-top: 154px;
+    box-sizing: border-box;
+border: 1px solid rgb(0, 0, 0);
+border-radius: 10.72px;
+
+box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+background: linear-gradient(89.44deg, rgb(174, 103, 250) 1.8%,rgb(244, 152, 103) 102.676%);
+height: 173px;
+
+display: flex;
+justify-content: space-between;
+flex-direction: row;
+
+
+padding: 2rem;
+margin: 4rem;
+border-radius: 1rem;}
+
+.CTA__content{
+    flex:1;
+    flex-direction: column;
+    align-items: center;
+    margin-left: 46px;
+}
+.CTA__content p {
+    font-family: var(--font-family);
+    font-size: 12px;
+    line-height: 30px;
+    font-weight: 500;
+}
+.CTA__content h3{
+    font-family: var(--font-family);
+    font-size: 24px;
+    line-height: 45px;
+    font-weight: 800;
+}
+.button1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-left: 2rem;
+
+
+}
+.button1 button {
+        background: #000;
+    color: #fff;
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 30px;
+    padding: 0.5rem 1rem;
+    border-radius: 2rem;
+
+    border: none;
+    outline: none;
+    cursor: pointer;
+    min-width: 150px;
+}

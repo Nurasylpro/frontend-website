@@ -1,0 +1,56 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:  2rem 6rem;
+    
+}
+.navbar-links {
+ flex: 1 ;
+ display: flex;
+ justify-content: flex-start;
+ align-items: center;
+}
+.navbar-links_logo {
+    margin-right: 2rem;
+}
+.navabr-links_logo img {
+    width: 62.56px;
+    height: 16.02px;
+}
+.navbar-links_container {
+    display: flex;
+    flex-direction: row;
+}
+.navbar-sign {
+    display: flex;
+    justify-content:flex-end;
+    align-items: center;
+} 
+.navbar-links_container p,
+.navbar-sign p,
+.navbar-menu_conatiner p {
+font-family: var(--font-family);
+font-size: 18px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+color: #fff;
+margin: 0 1rem;
+cursor: pointer;
+}
+.navbar-sign button,
+.navbar-menu_conatiner button {
+padding: 1rem 2rem;
+color:#fff;
+font-family: var(--font-family);
+font-size: 18px;
+font-style: normal;
+font-weight: 500;
+line-height: 25px;
+flex-shrink: 0;
+background: #FF4820;
+outline: none;
+cursor: pointer;
+border-radius: 5px;
+}
