@@ -6,9 +6,9 @@ A responsive landing page for a GPT-3 themed product, built in React with hand-w
 
 | | |
 |---|---|
-| **Type** | Personal learning project |
-| **Built** | December 2023 – May 2024 |
-| **Based on** | A JavaScript Mastery "modern UI/UX GPT-3" React tutorial |
+| Type | Personal learning project |
+| Built | December 2023 – May 2024 |
+| Based on | A JavaScript Mastery "modern UI/UX GPT-3" React tutorial |
 
 ## Sections
 
